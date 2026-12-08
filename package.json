@@ -107,7 +107,7 @@
     "devDependencies": {
         "archiver": "^7.0.1",
         "chokidar": "^4.0.3",
-        "dompurify": "3.4.12",
+        "dompurify": "3.5.1",
         "esbuild": "^0.28.0",
         "eslint": "^9.39.4",
         "fast-glob": "^3.3.3",
