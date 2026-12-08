@@ -111,7 +111,7 @@
         "esbuild": "^0.28.0",
         "eslint": "^9.39.4",
         "fast-glob": "^3.3.3",
-        "i18next-http-backend": "1.4.1",
+        "i18next-http-backend": "4.0.4",
         "jquery-i18next": "1.2.1",
         "jsdoc": "^4.0.5",
         "jsdoc-nr-template": "github:node-red/jsdoc-nr-template",
